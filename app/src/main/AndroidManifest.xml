@@ -45,6 +45,14 @@
         android:theme="@style/Theme.TabletHID"
         tools:targetApi="31">
 
+        <!-- Android 16 (targetSdk 36) ignores orientation/resizability requests on
+             large screens (sw >= 600dp). Gamepad and Touch Mouse rely on the user's
+             orientation preference, so opt out. This opt-out is honored only while
+             targeting API 36; targeting API 37 removes it. -->
+        <property
+            android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+            android:value="true" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"

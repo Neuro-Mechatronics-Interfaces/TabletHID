@@ -1,1 +1,7 @@
 /build
+# Android Studio files generated when app/ is opened as a standalone project.
+# Open the repository root instead.
+/.idea/
+/gradle/
+/.gradle/
+/local.properties

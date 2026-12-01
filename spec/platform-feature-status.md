@@ -8,6 +8,7 @@ This spec tracks the Android implementation in `app/` and the iOS equivalent in 
 | --- | --- | --- |
 | Native project | Complete Gradle Android app | Initial SwiftUI Xcode project scaffolded |
 | Minimum OS | Android 10 / API 29 | iOS/iPadOS 17.0 target |
+| Target OS | Android 16 / API 36 (`compileSdk`/`targetSdk` 36; AGP 8.13.2, Gradle 8.13, Kotlin 2.1.20). Opts out of Android 16 large-screen orientation override via `PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY`; that opt-out is removed when targeting API 37. Physical Android 16 tablet validation pending | n/a |
 | Primary UI | Fragment + XML + custom Views | SwiftUI views plus UIKit touch surface |
 | Local persistence | SharedPreferences XML, profile-scoped | UserDefaults, profile-scoped Codable keys |
 | Bluetooth permissions | Runtime `BLUETOOTH_CONNECT`, `BLUETOOTH_SCAN` | `NSBluetoothAlwaysUsageDescription` included for future transport experiments |
