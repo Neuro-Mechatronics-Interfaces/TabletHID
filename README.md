@@ -1,5 +1,8 @@
 # TabletHID
 
+[![Android](https://github.com/Neuro-Mechatronics-Interfaces/TabletHID/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Neuro-Mechatronics-Interfaces/TabletHID/actions/workflows/android-ci.yml)
+[![Website](https://github.com/Neuro-Mechatronics-Interfaces/TabletHID/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Neuro-Mechatronics-Interfaces/TabletHID/actions/workflows/deploy-pages.yml)
+
 An Android tablet app that turns the device into a Bluetooth HID peripheral. Supports two modes:
 
 - **Touch Mouse** — full-screen touch surface that emulates a relative-movement mouse with left/right click and scroll
